@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.ihm-theme-root {
+	background-color: var(--ihm-bg, #f0fdf4) !important;
+	transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+.ihm-themed-nav {
+	background: linear-gradient(90deg, var(--ihm-nav-start, #0d9488), var(--ihm-nav-end, #059669)) !important;
+	transition: background 0.35s ease, border-color 0.35s ease;
+}
+
+.ihm-theme-root .bg-secondary,
+.ihm-theme-root .bg-white {
+	background-color: var(--ihm-surface, #ffffff);
+	border: 1px solid var(--ihm-border, #cbd5e1);
+	transition: background-color 0.35s ease, border-color 0.35s ease;
+}
+
+.ihm-theme-root .btn-primary,
+.ihm-theme-root .bg-primary {
+	background-color: var(--ihm-accent, #0d9488) !important;
+	border-color: var(--ihm-accent, #0d9488) !important;
+	color: #ffffff !important;
+	transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.ihm-theme-root .btn-primary:hover,
+.ihm-theme-root .bg-primary:hover {
+	background-color: var(--ihm-accent-hover, #0f766e) !important;
+	border-color: var(--ihm-accent-hover, #0f766e) !important;
+}
+
+.ihm-theme-root .progress-primary::-webkit-progress-value {
+	background-color: var(--ihm-accent, #0d9488);
+}
+
+.ihm-theme-root .progress-primary::-moz-progress-bar {
+	background-color: var(--ihm-accent, #0d9488);
+}
+
+.ihm-highlight-ring {
+	outline: 2px solid var(--ihm-accent, #f59e0b) !important;
+	box-shadow: 0 0 0 4px rgba(15, 23, 42, 0.16) !important;
+}
